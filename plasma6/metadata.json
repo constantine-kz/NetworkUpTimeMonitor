@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [{ "Email": "frame.kox@gmail.com", "Name": "KoX" }],
+        "Category": "System Information",
+        "Description": "Real-time Wi-Fi, LAN & VPN connection uptime, speed monitor, IP & MAC copy",
+        "Description[ru]": "Таймер активных подключений (Wi-Fi, LAN, VPN), скорость и быстрое копирование IP/MAC",
+        "Icon": "network-wireless",
+        "Id": "org.local.wifiuptime",
+        "License": "GPL-3.0",
+        "Name": "NetworkUpTimeMonitor",
+        "Name[ru]": "Активные сетевые подключения (NetworkUpTimeMonitor)",
+        "Version": "1.0",
+    "Website": "https://github.com/constantine-kz/NetworkUpTimeMonitor"
+constantine-kz/NetworkUpTimeMonitor"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
