@@ -4,9 +4,9 @@
 
 ## Основные возможности (RU)
 * **Точный учёт времени соединения (Carrier Tracking):** отслеживает физическое состояние несущей (`carrier` / `operstate`) напрямую в ядре Linux — таймер не сбрасывается при продлении DHCP-аренды.
-* **Скорость и двойной счётчик трафика:** измерение скорости приёма и передачи с миллисекундной точностью (`Кбит/с` / `Мбит/с`), раздельный учёт трафика **текущей сессии** и **с момента запуска системы**, а также общий аптайм ОС (`SystemUpTime`).
+* **Скорость и двойной счётчик трафика:** измерение скорости приёма и передачи с миллисекундной точностью, раздельный учёт трафика **текущей сессии** и **с момента запуска системы**, а также общий аптайм ОС (`SystemUpTime`).
 * **Интерактивная карточка-подсказка:** прокручиваемое окно с выделением названий интерфейсов акцентным цветом темы, отображением шлюза, DNS-серверов, частоты и сигнала Wi-Fi, скорости порта Ethernet и MTU.
-* **Быстрое копирование:** двойной клик левой кнопкой мыши копирует IPv4-адрес с маской (`192.168.8.200/24`), нажатие на колёсико мыши копирует MAC-адрес.
+* **Быстрое копирование:** двойной клик левой кнопкой мыши копирует IPv4-адрес с маской, нажатие на колёсико мыши копирует MAC-адрес.
 * **Адаптивный интерфейс (по умолчанию 500 px):** настраиваемая прозрачность фона, размер шрифта, цветовая роль и ручной выбор физических или виртуальных интерфейсов (`Ethernet`, `WiFi`, `USB`, `VPN`, `virbr*`, `docker*`).
 
 ## Установка (RU)
@@ -23,9 +23,9 @@ A lightweight, completely self-contained network connection monitor for **KDE Pl
 
 ## Key Features (EN)
 * **Hardware Carrier-Tracking Uptime:** tracks physical link carrier state (`carrier` / `operstate`) directly in the Linux kernel — connection timers never reset during DHCP lease renewals.
-* **Speed & Dual Traffic Counters:** millisecond-precision RX/TX rates (`Кбит/с` / `Мбит/с`), separate counters for **current session traffic** and **total traffic since system boot**, plus overall `SystemUpTime`.
+* **Speed & Dual Traffic Counters:** millisecond-precision RX/TX rates, separate counters for **current session traffic** and **total traffic since system boot**, plus overall `SystemUpTime`.
 * **Interactive Scrollable Tooltip:** rich-text popup with theme accent-colored interface headers, default gateway, DNS servers, Wi-Fi frequency/signal strength, Ethernet link speed, and MTU.
-* **Quick Clipboard Actions:** double-clicking an interface row copies its IPv4 address with CIDR mask (`192.168.8.200/24`); middle-clicking copies the MAC address.
+* **Quick Clipboard Actions:** double-clicking an interface row copies its IPv4 address with CIDR mask; middle-clicking copies the MAC address.
 * **Adaptive Layout (500 px default width):** customizable background opacity, font size, theme color role, and manual selection of physical or virtual interfaces (`Ethernet`, `WiFi`, `USB`, `VPN`, `virbr*`, `docker*`).
 
 ## Installation (EN)
